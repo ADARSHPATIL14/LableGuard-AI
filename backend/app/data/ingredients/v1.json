@@ -1,0 +1,24 @@
+{
+  "version": "2026-12-11.1",
+  "sources": {
+    "hsr": {"title": "HSR Implementation Guide 9.1", "locator": "Section 4.4", "jurisdiction": "AU/NZ", "reviewed_on": "2026-12-11", "url": "https://www.healthstarrating.gov.au/sites/default/files/2026-09/Health%20Star%20Rating%20System%20Implementation%20Guide%20v9.1.pdf#page=14"},
+    "codex": {"title": "Codex GSFA", "locator": "Additive identity and functional classes", "jurisdiction": "International", "reviewed_on": "2026-12-11", "url": "https://www.fao.org/gsfaonline/additives/search.html"},
+    "labelling": {"title": "Codex CXS 1-1985", "locator": "Section 4.2", "jurisdiction": "International", "reviewed_on": "2026-12-11", "url": "https://codex.fao.org/docs/codexlibraries/standardsdocument/cxs_001e-pdf-31.pdf#page=5"}
+  },
+  "ingredients": [
+    {"id": "wheat-flour", "name": "Wheat flour", "aliases": ["refined wheat flour", "maida", "whole wheat flour", "wheat flour (atta)"], "type": "Cereal ingredient", "description": "Flour made from wheat.", "allergen": "Wheat", "fvnl": "none", "sources": ["hsr", "labelling"]},
+    {"id": "sugar", "name": "Sugar", "aliases": ["sucrose", "cane sugar", "white sugar"], "type": "Sweetener", "description": "An ingredient used for sweetness. See the nutrition panel for the declared amount of sugar.", "fvnl": "none", "sources": ["hsr"]},
+    {"id": "salt", "name": "Salt", "aliases": ["iodised salt", "iodized salt", "table salt"], "type": "Seasoning", "description": "See the nutrition panel for the product's declared sodium.", "fvnl": "none", "sources": ["hsr"]},
+    {"id": "palm-oil", "name": "Palm oil", "aliases": ["refined palm oil", "palmolein", "palm olein", "refined palmolein"], "type": "Oil", "description": "An oil ingredient. The ingredient name does not give the product's saturated fat content.", "fvnl": "none", "sources": ["hsr"]},
+    {"id": "water", "name": "Water", "aliases": [], "type": "Ingredient", "description": "Water is listed as an ingredient.", "fvnl": "none", "sources": ["hsr"]},
+    {"id": "milk-powder", "name": "Milk powder", "aliases": ["skimmed milk powder", "whole milk powder", "milk solids"], "type": "Dairy ingredient", "description": "An ingredient derived from milk.", "allergen": "Milk", "fvnl": "none", "sources": ["labelling", "hsr"]},
+    {"id": "peanut", "name": "Peanuts", "aliases": ["peanut", "groundnuts", "groundnut"], "type": "Legume ingredient", "description": "Peanuts are explicitly listed as an ingredient.", "allergen": "Peanuts", "fvnl": "ordinary", "sources": ["labelling", "hsr"]},
+    {"id": "almond", "name": "Almonds", "aliases": ["almond"], "type": "Nut ingredient", "description": "Almonds are explicitly listed as an ingredient.", "allergen": "Almonds", "fvnl": "ordinary", "sources": ["labelling", "hsr"]},
+    {"id": "tomato-paste", "name": "Tomato paste", "aliases": [], "type": "Vegetable ingredient", "description": "A concentrated tomato ingredient.", "fvnl": "concentrated", "sources": ["hsr"]},
+    {"id": "citric-acid", "name": "Citric acid", "aliases": ["INS 330", "E330"], "type": "Additive", "description": "Can be used to adjust acidity.", "fvnl": "none", "sources": ["codex", "hsr"]},
+    {"id": "ascorbic-acid", "name": "Ascorbic acid", "aliases": ["L-ascorbic acid", "INS 300", "E300"], "type": "Additive", "description": "Can be used as an antioxidant.", "fvnl": "none", "sources": ["codex", "hsr"]},
+    {"id": "sodium-benzoate", "name": "Sodium benzoate", "aliases": ["INS 211", "E211"], "type": "Additive", "description": "Can be used as a preservative. The label name alone does not establish its concentration.", "fvnl": "none", "sources": ["codex", "hsr"]},
+    {"id": "lecithin", "name": "Lecithin", "aliases": ["INS 322(i)"], "type": "Additive", "description": "Can be used as an emulsifier. The code alone does not identify its source.", "fvnl": "none", "sources": ["codex", "hsr"]},
+    {"id": "sodium-bicarbonate", "name": "Sodium hydrogen carbonate", "aliases": ["sodium bicarbonate", "baking soda", "INS 500(ii)"], "type": "Additive", "description": "Can be used to help a baked mixture rise.", "fvnl": "none", "sources": ["codex", "hsr"]}
+  ]
+}

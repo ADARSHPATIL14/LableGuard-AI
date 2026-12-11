@@ -1,0 +1,43 @@
+{
+  "photos": [
+    {
+      "image": "../backend/uploads/inspection_1/9a6552ff9ffd46069a9e487c5a4200f9.jpeg",
+      "split": "development",
+      "sku": "maggi-family-pack",
+      "conditions": ["sideways", "curved", "dot-matrix"],
+      "fields": {
+        "net_quantity": {"state": "visible", "value": "840 g"},
+        "mrp": {"state": "visible", "value": "180.00"}
+      },
+      "regions": [
+        {"orientation": 270, "box": [0.545, 0.706, 0.615, 0.75], "text": "840 g"},
+        {"orientation": 270, "box": [0.282, 0.866, 0.427, 0.899], "text": "180.00"}
+      ]
+    },
+    {
+      "image": "../backend/uploads/inspection_4/254f6fdd1e4a4f7c8c6a01d2f342db77.jpeg",
+      "split": "development",
+      "sku": "unilever-detergent-pouch",
+      "conditions": ["curved", "glare", "partial-panel"],
+      "fields": {
+        "net_quantity": {"state": "visible", "value": "2 L"},
+        "mrp": {"state": "unreadable"}
+      },
+      "regions": [
+        {"orientation": 0, "box": [0.594, 0.659, 0.639, 0.69], "text": "2 L"}
+      ]
+    },
+    {
+      "image": "../backend/instance/ocr-validation/photos/derived-blur.jpg",
+      "split": "development",
+      "sku": "maggi-family-pack",
+      "derived": true,
+      "conditions": ["blur"],
+      "fields": {
+        "mrp": {"state": "unreadable"},
+        "net_quantity": {"state": "unreadable"},
+        "expiry_date": {"state": "unreadable"}
+      }
+    }
+  ]
+}
